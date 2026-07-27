@@ -295,9 +295,4 @@ You are free to modify and use this for personal or commercial projects.
 
 ---
 
-# **Contact**
 
-**Developer:** Vishal Sharma  
-Portfolio: https://vishalsharmadev.in  
-GitHub: https://github.com/vishal-r-sharma  
-LinkedIn: https://linkedin.com/in/vishal-r-sharma  
