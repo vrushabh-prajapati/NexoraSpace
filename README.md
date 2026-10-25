@@ -17,7 +17,7 @@ NexoraSpace is built for:
 
 ![NexoraSpace Demo](nexoraspace-demo.gif)
 
-Live Demo: https://nexoraspace.vishalsharmadev.in/
+Live Demo:https://vrushabh.vishalsharmadev.in/
 
 ---
 
